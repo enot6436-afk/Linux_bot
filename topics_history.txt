@@ -33,6 +33,7 @@ Zorin OS
 alias: свои короткие команды
 apt или dnf
 curl и wget: скачать файл из терминала
+elementary OS
 man и --help: как читать документацию
 openSUSE
 tmux: терминал, который не умирает
