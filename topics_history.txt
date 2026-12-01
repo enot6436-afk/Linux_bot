@@ -3,6 +3,7 @@ Arch или Manjaro
 Bazzite
 CachyOS
 Debian
+Debian или Ubuntu
 Fedora Workstation
 Flatpak или Snap
 Flatpak, Snap и AppImage: в чём разница
