@@ -91,3 +91,4 @@ https://habr.com/ru/articles/1113156
 https://www.linux.org.ru/news/opensource/18427416
 https://www.linux.org.ru/news/linux-general/18428298
 https://www.opennet.ru/opennews/art.shtml?num=66795
+https://feed.itsfoss.com/link/24361/17546789/puter-builder
