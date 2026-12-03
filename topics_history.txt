@@ -25,6 +25,7 @@ Rocky Linux
 Rolling release или стабильные релизы
 SSH для начинающих
 Slackware
+Solus
 SteamOS
 Tails
 Ubuntu или Fedora
