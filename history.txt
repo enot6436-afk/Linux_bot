@@ -94,3 +94,4 @@ https://www.opennet.ru/opennews/art.shtml?num=66795
 https://feed.itsfoss.com/link/24361/17546789/puter-builder
 https://www.linux.org.ru/news/internet/18429128
 https://www.phoronix.com/news/AMD-Zen-6-No-VMScape
+https://www.phoronix.com/news/systemd-263-rc2
