@@ -20,6 +20,7 @@ MX Linux
 Manjaro
 NixOS
 Nobara
+Pop!_OS
 Pop!_OS или Ubuntu
 Rocky Linux
 Rolling release или стабильные релизы
