@@ -1,5 +1,6 @@
 ALT Linux
 Arch или Manjaro
+Bash-скрипты: зачем они нужны
 Bazzite
 CachyOS
 Debian
