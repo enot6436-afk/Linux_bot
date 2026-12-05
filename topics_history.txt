@@ -1,4 +1,5 @@
 ALT Linux
+Arch Linux
 Arch или Manjaro
 Bash-скрипты: зачем они нужны
 Bazzite
