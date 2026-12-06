@@ -98,3 +98,4 @@ https://www.phoronix.com/news/systemd-263-rc2
 https://losst.pro/kak-polzovatsya-scrcpy-dlya-vyvoda-ekrana-android-na-pk
 https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12
 https://www.linux.org.ru/news/internet/18433349
+https://losst.pro/kak-ustanovit-nixos-na-raspberry-pi-4
