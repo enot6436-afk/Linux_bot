@@ -31,6 +31,7 @@ Slackware
 Solus
 SteamOS
 Tails
+Ubuntu
 Ubuntu или Fedora
 Void Linux
 X11 или Wayland
