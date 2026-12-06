@@ -24,6 +24,7 @@ NixOS
 Nobara
 Pop!_OS
 Pop!_OS или Ubuntu
+Qubes OS
 Rocky Linux
 Rolling release или стабильные релизы
 SSH для начинающих
