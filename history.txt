@@ -100,3 +100,4 @@ https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12
 https://www.linux.org.ru/news/internet/18433349
 https://losst.pro/kak-ustanovit-nixos-na-raspberry-pi-4
 https://www.opennet.ru/opennews/art.shtml?num=66837
+https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review
