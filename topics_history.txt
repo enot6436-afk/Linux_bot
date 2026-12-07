@@ -1,4 +1,5 @@
 ALT Linux
+AlmaLinux
 Arch Linux
 Arch или Manjaro
 Bash-скрипты: зачем они нужны
