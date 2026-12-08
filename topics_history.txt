@@ -20,6 +20,7 @@ Kubuntu
 Linux Mint
 Linux Mint или Ubuntu
 Live-режим: попробовать Linux без установки
+Lubuntu
 MX Linux
 Manjaro
 NixOS
