@@ -38,6 +38,7 @@ Tails
 Ubuntu
 Ubuntu или Fedora
 Void Linux
+Wine и Proton: игры на Linux
 X11 или Wayland
 Xubuntu
 Zorin OS
