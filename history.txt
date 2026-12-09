@@ -102,3 +102,4 @@ https://losst.pro/kak-ustanovit-nixos-na-raspberry-pi-4
 https://www.opennet.ru/opennews/art.shtml?num=66837
 https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review
 https://www.phoronix.com/news/QEMU-AI-Changes
+https://www.opennet.ru/opennews/art.shtml?num=66852
