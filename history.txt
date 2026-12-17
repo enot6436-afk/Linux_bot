@@ -114,3 +114,4 @@ https://xakep.ru/2026/12/14/50-gb-traffic
 https://feed.itsfoss.com/link/24361/17567858/superpod-os-openeuler
 https://xakep.ru/2026/12/16/cloudflare-belgium
 https://www.opennet.ru/opennews/art.shtml?num=66929
+https://feed.itsfoss.com/link/24361/17571011/rubyos
