@@ -8,6 +8,7 @@ Bazzite
 CachyOS
 Debian
 Debian или Ubuntu
+Deepin
 EndeavourOS
 Fedora Workstation
 Flatpak или Snap
