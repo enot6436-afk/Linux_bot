@@ -31,6 +31,7 @@ Nobara
 Pop!_OS
 Pop!_OS или Ubuntu
 Qubes OS
+Raspberry Pi OS
 Rocky Linux
 Rolling release или стабильные релизы
 SSH для начинающих
