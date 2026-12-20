@@ -21,6 +21,7 @@ Kali или Parrot для обучения
 Kubuntu
 Linux Mint
 Linux Mint или Ubuntu
+Linux в виртуальной машине: безопасная проба
 Linux на старом ноутбуке: как оживить железо
 Live-режим: попробовать Linux без установки
 Lubuntu
