@@ -127,3 +127,4 @@ https://habr.com/ru/articles/1121022
 https://xakep.ru/2026/12/18/oracle24shell
 https://www.omgubuntu.co.uk/2026/12/firefox-install-script-linux
 https://losst.pro/ustanovka-i-nastrojka-kitty-terminal
+https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape
