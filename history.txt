@@ -131,3 +131,4 @@ https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape
 https://losst.pro/prostaya-ustanovka-i-nastrojka-jellyfin
 https://www.opennet.ru/opennews/art.shtml?num=66969
 https://www.opennet.ru/opennews/art.shtml?num=66981
+https://habr.com/ru/articles/1123118
