@@ -3,6 +3,7 @@ AlmaLinux
 Alpine Linux
 Arch Linux
 Arch или Manjaro
+Bash или Zsh
 Bash-скрипты: зачем они нужны
 Bazzite
 CachyOS
