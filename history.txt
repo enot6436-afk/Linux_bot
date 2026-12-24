@@ -134,3 +134,4 @@ https://www.opennet.ru/opennews/art.shtml?num=66981
 https://habr.com/ru/articles/1123118
 https://www.opennet.ru/opennews/art.shtml?num=66980
 https://www.linux.org.ru/news/kernel/18445929
+https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits
