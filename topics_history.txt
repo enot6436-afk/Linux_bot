@@ -50,6 +50,7 @@ X11 или Wayland
 Xubuntu
 Zorin OS
 alias: свои короткие команды
+antiX Linux
 apt или dnf
 curl и wget: скачать файл из терминала
 elementary OS
