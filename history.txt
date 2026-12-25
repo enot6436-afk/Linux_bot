@@ -137,3 +137,4 @@ https://www.linux.org.ru/news/kernel/18445929
 https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits
 https://habr.com/ru/articles/1122834
 https://habr.com/ru/articles/1123130
+https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss
