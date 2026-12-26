@@ -140,3 +140,4 @@ https://habr.com/ru/articles/1123130
 https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss
 https://www.linux.org.ru/news/opensource/18445234
 https://www.opennet.ru/opennews/art.shtml?num=66996
+https://www.omgubuntu.co.uk/2026/12/radxa-x5-intel-n150-announced
