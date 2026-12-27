@@ -143,3 +143,4 @@ https://www.opennet.ru/opennews/art.shtml?num=66996
 https://www.omgubuntu.co.uk/2026/12/radxa-x5-intel-n150-announced
 https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap
 https://www.phoronix.com/news/Linux-7.5-Driver-Core
+https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub
