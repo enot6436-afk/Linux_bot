@@ -6,6 +6,7 @@ Arch или Manjaro
 Bash или Zsh
 Bash-скрипты: зачем они нужны
 Bazzite
+Bodhi Linux
 CachyOS
 Debian
 Debian или Ubuntu
