@@ -28,6 +28,7 @@ Linux на старом ноутбуке: как оживить железо
 Live-режим: попробовать Linux без установки
 Lubuntu
 MX Linux
+Mageia
 Manjaro
 NixOS
 Nobara
