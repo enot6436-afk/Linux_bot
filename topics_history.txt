@@ -8,6 +8,7 @@ Bash-скрипты: зачем они нужны
 Bazzite
 Bodhi Linux
 CachyOS
+Cinnamon или KDE Plasma: какой интерфейс ближе пользователю Windows
 Debian
 Debian или Ubuntu
 Deepin
