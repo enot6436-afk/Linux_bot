@@ -32,6 +32,7 @@ Mageia
 Manjaro
 NixOS
 Nobara
+PipeWire или PulseAudio
 Pop!_OS
 Pop!_OS или Ubuntu
 Puppy Linux
