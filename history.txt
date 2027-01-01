@@ -155,3 +155,4 @@ https://habr.com/ru/articles/1126820
 https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53
 https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing
 https://www.opennet.ru/opennews/art.shtml?num=67046
+https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR
