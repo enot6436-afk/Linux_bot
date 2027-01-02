@@ -52,6 +52,7 @@ Vim или Nano: какой текстовый редактор выбрать �
 Void Linux
 Wine и Proton: игры на Linux
 X11 или Wayland
+XFCE или MATE: сравнение лёгких рабочих столов
 Xubuntu
 Zorin OS
 alias: свои короткие команды
