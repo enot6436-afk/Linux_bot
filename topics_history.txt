@@ -45,6 +45,7 @@ SSH для начинающих
 Slackware
 Solus
 SteamOS
+TUXEDO OS
 Tails
 Ubuntu
 Ubuntu или Fedora
